@@ -19,8 +19,12 @@ repositories {
 
 dependencies {
 	implementation 'org.springframework.boot:spring-boot-starter'
+	implementation("com.oracle.database.jdbc:ojdbc11:23.26.4.0.0")
+	implementation("org.springframework.boot:spring-boot-starter-aop:3.5.16")
 	testImplementation 'org.springframework.boot:spring-boot-starter-test'
 	testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+	implementation 'com.oracle.database.jdbc:ojdbc11:23.3.0.23.09'
+
 }
 
 tasks.named('test') {
